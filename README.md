@@ -13,7 +13,7 @@ Desenvolvo aplicações em C# para monitorar sensores e analisar sinais.
 
 ### Sobre mim
 
-Sou **engenheiro de computação**, formado em 2015. Divido minha rotina entre o desenvolvimento de aplicações **.NET** e a sala de aula, onde atuo como **instrutor do SENAI**.
+Sou **engenheiro de computação**, formado em 2015. Divido minha rotina entre o desenvolvimento de aplicações **.NET** e a sala de aula, onde atuo como **instrutor principal de desenvolvimento de software** no **SENAI**.
 
 **“Por que fazer assim?”** Em aula, essa pergunta abre espaço para testar caminhos diferentes. Ao programar, a mesma pergunta me faz pensar em quem vai precisar entender e manter aquela solução daqui a alguns anos.
 
