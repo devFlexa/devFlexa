@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300" role="img" aria-labelledby="title">
+<title id="title">Thiago Flexa — Software Engineer | .NET Developer</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#07142a"/><stop offset=".6" stop-color="#0a2041"/><stop offset="1" stop-color="#0e3261"/></linearGradient>
+<linearGradient id="plane" x2=".9" y2="1"><stop stop-color="#12447d"/><stop offset="1" stop-color="#0956b4"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#9acfff" opacity=".24"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#bg)"/>
+<g transform="translate(531 72) scale(.53)" stroke-width="2" stroke-linejoin="round" fill="none">
+<rect x="-310" y="-155" width="600" height="320" fill="url(#grid)"/>
+<path d="M-300 -76H-170L-110 -16H0" stroke="#29d3ef" opacity="0.46"/><path d="M-216 94H-170L-90 14H0" stroke="#337ad1" opacity="0.68"/><path d="M-154 130L-100 76H-48L0 28" stroke="#29d3ef" opacity="0.46"/><path d="M-24 -150V-110L28 -58V0" stroke="#337ad1" opacity="0.68"/><path d="M266 -108H175L103 -36H0" stroke="#29d3ef" opacity="0.46"/><path d="M256 70H150L92 12H0" stroke="#337ad1" opacity="0.68"/><path d="M128 152V118L68 58H0" stroke="#29d3ef" opacity="0.46"/><path d="M-290 -38H-200L-150 12H0" stroke="#337ad1" opacity="0.68"/><path d="M238 -16H0" stroke="#29d3ef" opacity="0.46"/><circle cx="-170" cy="-76" r="5" stroke="#43e2f8" fill="#0c2344"/><circle cx="-170" cy="94" r="5" stroke="#6eafff" fill="#0c2344"/><circle cx="-100" cy="76" r="5" stroke="#43e2f8" fill="#0c2344"/><circle cx="-24" cy="-110" r="5" stroke="#6eafff" fill="#0c2344"/><circle cx="175" cy="-108" r="5" stroke="#43e2f8" fill="#0c2344"/><circle cx="150" cy="70" r="5" stroke="#6eafff" fill="#0c2344"/><circle cx="128" cy="118" r="5" stroke="#43e2f8" fill="#0c2344"/><circle cx="-200" cy="-38" r="5" stroke="#6eafff" fill="#0c2344"/><circle cx="178" cy="-16" r="5" stroke="#43e2f8" fill="#0c2344"/><g transform="translate(0 48)"><path d="M-108 0L0 -56 108 0V10L0 66 -108 10Z" fill="#102f69" stroke="#437fe9"/><path d="M-108 0L0 -56 108 0 0 56Z" stroke="#438eff" fill="url(#plane)"/><path d="M0 56v10" stroke="#83dcff"/></g><g transform="translate(0 16)"><path d="M-108 0L0 -56 108 0V10L0 66 -108 10Z" fill="#102f69" stroke="#437fe9"/><path d="M-108 0L0 -56 108 0 0 56Z" stroke="#438eff" fill="url(#plane)"/><path d="M0 56v10" stroke="#83dcff"/></g><g transform="translate(0 -16)"><path d="M-108 0L0 -56 108 0V10L0 66 -108 10Z" fill="#102f69" stroke="#437fe9"/><path d="M-108 0L0 -56 108 0 0 56Z" stroke="#6ef6ff" fill="url(#plane)"/><path d="M0 56v10" stroke="#83dcff"/></g>
+<g stroke="#9af9ff" stroke-width="5" stroke-linecap="round" transform="translate(0 -16)"><path d="M-19 -11L-39 0 -19 11M19 -11L39 0 19 11M7 -15L-7 15"/></g>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif" transform="translate(30 0)">
+<rect y="48" width="56" height="5" rx="2" fill="#41daed"/>
+<text y="140" x="-4" fill="#f9fbff" font-size="65" font-weight="700" letter-spacing="-2">Thiago Flexa</text>
+<text y="195" fill="#69e4fa" font-size="29" font-weight="600">Software Engineer | .NET Developer</text>
+<text y="244" fill="#ceddf3" font-size="22">Backend Engineering · Software Architecture · IoT</text>
+</g></svg>
