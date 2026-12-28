@@ -13,8 +13,11 @@ Desenvolvo aplicações em C# para monitorar sensores e analisar sinais.
 
 ### Sobre mim
 
-- Trabalho com **telemetria** para acompanhar mudanças de temperatura e identificar quando uma oscilação vira um alerta.
-- Exploro **processamento de sinais** para entender quais frequências aparecem na vibração de um motor.
+Sou **engenheiro de computação**, formado em 2015. Divido minha rotina entre o desenvolvimento de aplicações **.NET** e a sala de aula, onde atuo como **instrutor do SENAI**.
+
+**“Por que fazer assim?”** Em aula, essa pergunta abre espaço para testar caminhos diferentes. Ao programar, a mesma pergunta me faz pensar em quem vai precisar entender e manter aquela solução daqui a alguns anos.
+
+O que mais me atrai na **Internet das Coisas** é a ligação entre eletrônica e software. Uma pequena variação de temperatura, por exemplo, pode ser só ruído ou o primeiro sinal de uma falha. Gosto do desafio de escrever o código que ajuda a distinguir uma coisa da outra.
 
 ### Tecnologias
 
