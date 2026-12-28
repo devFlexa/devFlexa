@@ -12,19 +12,19 @@ Desenvolvo aplicações em C# para monitorar sensores e analisar sinais.
 
 ![Linha](line.svg)
 
-### 👋 Sobre mim
+### Sobre mim
 
-- 🌡️ Trabalho com **telemetria** para acompanhar mudanças de temperatura e identificar quando uma oscilação vira um alerta.
-- 📈 Exploro **processamento de sinais** para entender quais frequências aparecem na vibração de um motor.
-- 🧪 Incluo simulações nos projetos para que você possa testá-los sem hardware.
+- Trabalho com **telemetria** para acompanhar mudanças de temperatura e identificar quando uma oscilação vira um alerta.
+- Exploro **processamento de sinais** para entender quais frequências aparecem na vibração de um motor.
+- Incluo simulações nos projetos para que você possa testá-los sem hardware.
 
-### ⚡ Do sensor ao painel
+### Do sensor ao painel
 
 ```text
 Sensor  ──►  API em C#  ──►  Regras de alerta  ──►  Painel web
 ```
 
-### 🛠️ Tecnologias
+### Tecnologias
 
 ![C#, .NET, JavaScript, HTML, CSS, Git, GitHub e GitHub Actions](https://skillicons.dev/icons?i=cs,dotnet,js,html,css,git,github,githubactions&theme=dark)
 
@@ -32,7 +32,7 @@ Sensor  ──►  API em C#  ──►  Regras de alerta  ──►  Painel web
 
 <a name="projetos"></a>
 
-### 📌 Meus aplicativos
+### Meus aplicativos
 
 <table>
 <tr>
@@ -61,6 +61,6 @@ Analisador de vibração em C# com importação de CSV. A demonstração separa 
 </tr>
 </table>
 
-### 💬 Fale comigo
+### Fale comigo
 
 Para discutir uma melhoria ou compartilhar um teste, abra uma issue no [FrostRelay](https://github.com/devFlexa/FrostRelay/issues) ou no [RotorLens](https://github.com/devFlexa/RotorLens/issues).
