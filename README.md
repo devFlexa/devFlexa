@@ -18,4 +18,4 @@ Desenvolvo aplicações em C# para monitorar sensores e analisar sinais.
 
 ### Tecnologias
 
-![C#, .NET, JavaScript, HTML, CSS, Git, GitHub e GitHub Actions](https://skillicons.dev/icons?i=cs,dotnet,js,html,css,git,github,githubactions&theme=dark)
+![C#, .NET, Angular, Azure, React, Python, Java, JavaScript, HTML, CSS, Git, GitHub e GitHub Actions](https://skillicons.dev/icons?i=cs,dotnet,angular,azure,react,python,java,js,html,css,git,github,githubactions&theme=dark)
