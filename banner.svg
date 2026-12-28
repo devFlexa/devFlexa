@@ -1,8 +1,20 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250">
-<defs><linearGradient id="bg"><stop stop-color="#101831"/><stop offset="1" stop-color="#162f49"/></linearGradient>
-<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#80bfff" opacity=".14"/></pattern></defs>
-<rect width="1000" height="250" rx="20" fill="url(#bg)"/><rect x="540" width="440" height="250" fill="url(#grid)"/>
-<g font-family="Consolas,monospace" fill="#62ead7"><text x="48" y="56" font-size="17" letter-spacing="4">C#  /  .NET  /  IoT</text>
-<text x="44" y="144" font-size="78" font-weight="bold" fill="#f5f9ff">devFlexa</text>
-<text x="50" y="201" font-size="22" fill="#b6cce3">Telemetria e análise de sinais</text>
-<polyline points="580,128.0 582,128.2 584,128.5 586,128.8 588,129.0 590,129.3 592,129.5 594,129.7 596,129.8 598,129.7 600,129.6 602,129.3 604,128.9 606,128.4 608,127.8 610,127.1 612,126.3 614,125.5 616,124.7 618,124.1 620,123.6 622,123.2 624,123.2 626,123.4 628,123.9 630,124.8 632,126.0 634,127.5 636,129.2 638,131.0 640,133.0 642,134.8 644,136.5 646,137.9 648,138.9 650,139.3 652,139.1 654,138.2 656,136.6 658,134.3 660,131.4 662,127.9 664,124.1 666,120.1 668,116.2 670,112.5 672,109.4 674,107.1 676,105.8 678,105.6 680,106.7 682,109.2 684,112.9 686,117.9 688,123.8 690,130.5 692,137.6 694,144.7 696,151.4 698,157.3 700,161.9 702,165.0 704,166.2 706,165.3 708,162.3 710,157.1 712,150.0 714,141.2 716,131.1 718,120.3 720,109.4 722,98.9 724,89.4 726,81.7 728,76.1 730,73.1 732,73.1 734,76.0 736,81.9 738,90.6 740,101.7 742,114.6 744,128.7 746,143.1 748,157.2 750,170.1 752,181.0 754,189.4 756,194.5 758,196.2 760,194.3 762,188.7 764,179.7 766,167.9 768,153.7 770,138.0 772,121.7 774,105.5 776,90.5 778,77.4 780,67.1 782,60.0 784,56.5 786,56.9 788,61.0 790,68.7 792,79.5 794,92.8 796,107.8 798,123.6 800,139.5 802,154.4 804,167.7 806,178.6 808,186.5 810,191.2 812,192.4 814,190.2 816,184.7 818,176.4 820,165.8 822,153.6 824,140.4 826,127.1 828,114.4 830,102.9 832,93.2 834,85.8 836,80.9 838,78.8 840,79.4 842,82.5 844,87.8 846,95.0 848,103.5 850,112.9 852,122.4 854,131.7 856,140.3 858,147.6 860,153.4 862,157.5 864,159.7 866,160.1 868,158.8 870,155.9 872,151.8 874,146.8 876,141.1 878,135.2 880,129.4 882,124.0 884,119.3 886,115.4 888,112.6 890,110.8 892,110.1 894,110.4 896,111.7 898,113.6 900,116.2 902,119.1 904,122.2 906,125.3 908,128.3 910,130.9 912,133.0 914,134.7 916,135.8 918,136.4 920,136.5 922,136.1 924,135.3 926,134.2 928,132.9 930,131.5 932,130.1 934,128.7 936,127.5 938,126.4 940,125.6 942,125.0 944,124.7 946,124.6 948,124.6 950,124.9 952,125.3 954,125.8 956,126.3 958,126.9 960,127.4 962,127.9 964,128.3 966,128.7 968,128.9 970,129.1 972,129.2 974,129.2 976,129.1 978,129.0" stroke="#62ead7" fill="none" stroke-width="3"/><circle cx="580" cy="128" r="6"/><circle cx="978" cy="128" r="6"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 218" width="1080" height="218" role="img" aria-labelledby="title">
+  <title id="title">Thiago Flexa | Software Engineering · .NET · Technical Education</title>
+  <defs>
+    <linearGradient id="navy"><stop stop-color="#081932"/><stop offset="1" stop-color="#103468"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#80baff" opacity=".28"/></pattern>
+  </defs>
+  <rect width="1080" height="218" rx="16" fill="url(#navy)"/>
+  <rect x="690" width="375" height="218" fill="url(#dots)"/>
+  <path d="M52 43h56" stroke="#55dcee" stroke-width="5"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="48" y="122" fill="#ffffff" font-size="72" font-weight="700" letter-spacing="-2">Thiago Flexa</text>
+    <text x="52" y="170" fill="#c9d9ef" font-size="24">Software Engineering · .NET · Technical Education</text>
+  </g>
+  <g fill="none" stroke-linejoin="round" stroke-width="3">
+    <path d="M786 103l104 55 104-55v27l-104 55-104-55z" stroke="#4985ed"/>
+    <path d="M786 76l104 55 104-55v27l-104 55-104-55z" stroke="#8cb9ff"/>
+    <path d="M786 76l104-54 104 54-104 55z" stroke="#64deed" fill="#103568"/>
+    <path d="M890 131v54" stroke="#8cb9ff"/>
+  </g>
+</svg>
