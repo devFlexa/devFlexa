@@ -1,18 +1,66 @@
-﻿![devFlexa • C#, .NET e IoT](banner.svg)
+﻿![devFlexa • C# • .NET • IoT](banner.svg)
 
-### Olá, sou o devFlexa 👋
+<div align="center">
 
-Sou desenvolvedor **.NET com foco em IoT**. Gosto de investigar o que os sensores revelam sobre um equipamento. Quando uma oscilação de temperatura merece um alerta? Quais frequências aparecem na vibração de um motor?
+## Desenvolvedor .NET • Internet das Coisas
 
-Meus projetos exploram essas perguntas em C#, com dados simulados para que você possa testar tudo sem uma bancada de eletrônica.
+Desenvolvo aplicações em C# para monitorar sensores e analisar sinais.
 
-### Laboratório de IoT
+[![Explorar projetos](explore.svg)](#projetos)
 
-| Projeto | O que você pode experimentar | Tecnologias |
-| :--- | :--- | :--- |
-| **FrostRelay** | Simular duas câmaras frias e acompanhar o disparo e a recuperação dos alarmes em tempo real. | ASP.NET Core · HTTP · SVG |
-| **RotorLens** | Separar as frequências de uma vibração e gerar um gráfico a partir de amostras em CSV. | C# · System.Numerics · DFT |
+</div>
 
-**Ferramentas** &nbsp; `.NET 8` &nbsp; `Git` &nbsp; `GitHub Actions`
+![Linha](line.svg)
 
-[Explorar meus repositórios →](https://github.com/devFlexa?tab=repositories)
+### 👋 Sobre mim
+
+- 🌡️ Trabalho com **telemetria** para acompanhar mudanças de temperatura e identificar quando uma oscilação vira um alerta.
+- 📈 Exploro **processamento de sinais** para entender quais frequências aparecem na vibração de um motor.
+- 🧪 Incluo simulações nos projetos para que você possa testá-los sem hardware.
+
+### ⚡ Do sensor ao painel
+
+```text
+Sensor  ──►  API em C#  ──►  Regras de alerta  ──►  Painel web
+```
+
+### 🛠️ Tecnologias
+
+![C#, .NET, JavaScript, HTML, CSS, Git, GitHub e GitHub Actions](https://skillicons.dev/icons?i=cs,dotnet,js,html,css,git,github,githubactions&theme=dark)
+
+![Linha](line.svg)
+
+<a name="projetos"></a>
+
+### 📌 Meus aplicativos
+
+<table>
+<tr>
+<td width="112" align="center"><a href="https://github.com/devFlexa/FrostRelay"><img src="FrostRelay.svg" width="82" alt="FrostRelay"></a></td>
+<td>
+
+#### FrostRelay
+
+Painel de cadeia de frio em ASP.NET Core. Simule duas câmaras e acompanhe como o alarme reage ao aquecimento e à recuperação da temperatura.
+
+[![Ver repositório](repo.svg)](https://github.com/devFlexa/FrostRelay)
+
+</td>
+</tr>
+<tr>
+<td width="112" align="center"><a href="https://github.com/devFlexa/RotorLens"><img src="RotorLens.svg" width="82" alt="RotorLens"></a></td>
+<td>
+
+#### RotorLens
+
+Analisador de vibração em C# com importação de CSV. A demonstração separa dois sinais de 30 e 60 Hz e gera um gráfico do espectro.
+
+[![Ver repositório](repo.svg)](https://github.com/devFlexa/RotorLens) [![Ver gráfico](chart.svg)](https://github.com/devFlexa/RotorLens/blob/main/demo.svg)
+
+</td>
+</tr>
+</table>
+
+### 💬 Fale comigo
+
+Para discutir uma melhoria ou compartilhar um teste, abra uma issue no [FrostRelay](https://github.com/devFlexa/FrostRelay/issues) ou no [RotorLens](https://github.com/devFlexa/RotorLens/issues).
